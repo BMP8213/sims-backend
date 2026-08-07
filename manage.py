@@ -19,4 +19,7 @@ def main():
 
 
 if __name__ == '__main__':
+    port = os.environ.get('PORT')
+    if len(sys.argv) == 2 and sys.argv[1] == 'runserver' and port:
+        sys.argv.append(f'0.0.0.0:{port}')
     main()
