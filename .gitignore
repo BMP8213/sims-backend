@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Django
+*.log
+*.pot
+*.pyc
+*.sqlite3
+*.sqlite3-journal
+media/
+staticfiles/
+
+# Environment variables
+.env
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Mac
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# PyCharm
+*.iml
+.idea/
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+.Python
+build/
+dist/
+.eggs/
+.eggs
+*.egg-info/
+.installed.cfg
+*.egg
+
+# mypy
+.mypy_cache/
+
+# coverage
+.coverage
+htmlcov/
+coverage.xml
+
+# local env
+local_settings.py
+
+# logs
+logs/
+*.log
+
+# pipenv
+Pipfile.lock
+
+# pytest
+.pytest_cache/
+
+# celery beat schedule file
+celerybeat-schedule
+
+# SQLite
+db.sqlite3
+
+# Django stuff:
+*.log
+
+# SQL files
+*.sql
