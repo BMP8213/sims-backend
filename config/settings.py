@@ -30,7 +30,11 @@ SECRET_KEY = 'django-insecure-vl#pc_lgucr3=h7z5sv@mkfug1$qb19nw+!1fj-i#=&)8)nwg=
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = [
+    'localhost',
+    '127.0.0.1',
+    'sims-backend-o6jz.onrender.com',
+]
 
 
 # Application definition
