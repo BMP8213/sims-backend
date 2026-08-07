@@ -1,0 +1,37 @@
+# DB_ENGINE=postgresql
+# DB_NAME=student_management_db
+# DB_USER=postgres
+# DB_PASSWORD=2026
+# DB_HOST=localhost
+# DB_PORT=5432
+host=db.azubxnytpuhgcnwpphyx.supabase.co
+port=5432
+database=postgres
+user=postgres
+password=JjVgYT4DQMH1Swnz
+
+
+SUPABASE_URL=https://azubxnytpuhgcnwpphyx.supabase.co
+SUPABASE_PUBLISHABLE_KEY=sb_publishable_TVqpsT_XITDP0oG_aDqTVQ_slcCjxpD
+SUPABASE_SECRET_KEY=sb_secret_-fUjUdaTsOntUGgAbUDAEA_sInqPSO4
+SUPABASE_JWKS_URL=https://azubxnytpuhgcnwpphyx.supabase.co/auth/v1/.well-known/jwks.json
+
+# Primary connection string for Django (Postgres/Supabase)
+DATABASE_URL=postgres://postgres:JjVgYT4DQMH1Swnz@localhost:5432/postgres
+
+# Public Supabase endpoints
+SUPABASE_URL=https://azubxnytpuhgcnwpphyx.supabase.co
+SUPABASE_JWKS_URL=https://azubxnytpuhgcnwpphyx.supabase.co/auth/v1/.well-known/jwks.json
+
+# --- SSH tunnel example ---
+# If your local network lacks IPv6, create an SSH tunnel from a remote IPv6-capable host
+# to forward local port 5432 through that host to the Supabase DB.
+# Run this on your LOCAL machine (it opens a tunnel through remote-host):
+#   ssh -L 5432:db.azubxnytpuhgcnwpphyx.supabase.co:5432 user@remote-host -N
+# To run the tunnel in the background:
+#   ssh -f -N -L 5432:db.azubxnytpuhgcnwpphyx.supabase.co:5432 user@remote-host
+# Use autossh for a persistent tunnel:
+#   autossh -M 0 -f -N -L 5432:db.azubxnytpuhgcnwpphyx.supabase.co:5432 user@remote-host
+# Then point Django at localhost (example value to use while the tunnel is active):
+DATABASE_URL_SSH=postgres://postgres:JjVgYT4DQMH1Swnz@localhost:5432/postgres
+# Optionally replace the main DATABASE_URL with the localhost value while the tunnel is running.

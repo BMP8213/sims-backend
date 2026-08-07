@@ -1,0 +1,12 @@
+Django>=6.0,<6.1
+mypy_extensions
+
+djangorestframework>=3.15
+
+djangorestframework-simplejwt>=5.5
+
+django-cors-headers>=4.9
+
+Pillow>=12.0
+psycopg2-binary>=2.9
+python-dotenv>=1.2
